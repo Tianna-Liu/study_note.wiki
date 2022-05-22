@@ -51,3 +51,4 @@
 ![image](https://user-images.githubusercontent.com/18749879/168081463-98b8251d-08d7-4979-ab9b-73ae3e3005d1.png)
   - 而CNN和transformer就不存在这个问题，每一步都可以并行计算。那RNN 还有没有并行的可能呢？
 5. 如何改造RNN的并行能力 
+  - 因为RNN 不能并行的症结在于，T
